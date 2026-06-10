@@ -54,7 +54,7 @@ $ docker compose exec web rails db:migrate
 ## 6.CSS, JavaScript用のサーバー起動
 docker compose up が実行されているターミナルとは別のターミナル上で、以下のコマンドを実行してください。
 ```
-$ docker compose exec web bin/dev
+$ c
 ```
 
 <br /><br />
